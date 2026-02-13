@@ -10,7 +10,18 @@
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container">
-            <div class="navbar-brand">SMK PGRI 5 JEMBER</div>
+            <div class="navbar-brand" style="display: flex; align-items: center; gap: 15px;">
+                <!-- Logo -->
+                <img src="https://esemkaprima.com/assets/image/banner/main2.png"
+                     alt="Logo SMK PGRI 5 Jember"
+                     style="height: 45px; width: auto; object-fit: contain;">
+
+                <!-- Text -->
+                <span style="font-size: 20px; font-weight: 700; letter-spacing: 0.5px;">
+                    SMK PGRI 5 JEMBER
+                </span>
+            </div>
+
             <div class="navbar-menu">
                 <a href="{{ route('home') }}">Home</a>
                 @auth

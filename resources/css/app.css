@@ -96,7 +96,7 @@ button {
 }
 
 .btn-register {
-    
+
     color: #667eea;
     padding: 10px 20px;
     border-radius: 25px;
@@ -564,5 +564,64 @@ footer {
 
     .table-container {
         overflow-x: auto;
+    }
+}
+
+
+/* Hero Section Responsive */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero-tagline {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.hero-description {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+    text-align: left;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Responsive untuk Mobile */
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 60px 0 !important;
+        background-attachment: scroll !important;
+    }
+
+    .hero h1 {
+        font-size: 32px !important;
+    }
+
+    .hero-tagline {
+        font-size: 16px !important;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .hero-description div[style*="grid"] {
+        grid-template-columns: 1fr !important;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr !important;
+        margin-top: 20px !important;
     }
 }

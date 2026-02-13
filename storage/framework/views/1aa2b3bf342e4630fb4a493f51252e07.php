@@ -10,7 +10,18 @@
     <!-- Navbar -->
     <nav class="navbar">
         <div class="container">
-            <div class="navbar-brand">SMK PGRI 5 JEMBER</div>
+            <div class="navbar-brand" style="display: flex; align-items: center; gap: 15px;">
+                <!-- Logo -->
+                <img src="https://esemkaprima.com/assets/image/banner/main2.png"
+                     alt="Logo SMK PGRI 5 Jember"
+                     style="height: 45px; width: auto; object-fit: contain;">
+
+                <!-- Text -->
+                <span style="font-size: 20px; font-weight: 700; letter-spacing: 0.5px;">
+                    SMK PGRI 5 JEMBER
+                </span>
+            </div>
+
             <div class="navbar-menu">
                 <a href="<?php echo e(route('home')); ?>">Home</a>
                 <?php if(auth()->guard()->check()): ?>
@@ -58,4 +69,4 @@
     </footer>
 </body>
 </html>
-<?php /**PATH C:\Users\SMK PGRI 05 JEMBER\Documents\ekskul-smk\resources\views/layouts/app.blade.php ENDPATH**/ ?>
+<?php /**PATH /data/data/com.termux/files/home/ekskul-smk/resources/views/layouts/app.blade.php ENDPATH**/ ?>
